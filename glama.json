@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "309441738"
+  ],
+  "name": "Themed Cruise Packages",
+  "description": "Discover themed cruise packages that cater to specific interests such as culinary adventures or wellness retreats. Perfect for niche travelers."
+}
